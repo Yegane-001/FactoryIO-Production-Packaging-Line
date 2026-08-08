@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlIO Version="v1.0.0">
+  <Properties SyncReset="true" CycleTime="10" />
+  <Diagram DiagramPosition="-1131,180" DiagramScale="0.822702474791881">
+    <NodeData Key="2" Location="-955 -45" NodeType="BooleanSource" ButtonChecked="True" />
+    <NodeData Key="3" Location="-475 5" NodeType="OutputBit" MemMapAddress="6" NodeDescription="Belt Conveyor (2m) 0" />
+    <NodeData Key="4" Location="50 735" NodeType="OutputBit" MemMapAddress="3" NodeDescription="Belt Conveyor (4m) 0" />
+    <NodeData Key="6" Location="-480 120" NodeType="OutputBit" MemMapAddress="1" NodeDescription="Belt Conveyor (6m) 0" />
+    <NodeData Key="7" Location="-300 75" NodeType="InputBit" MemMapAddress="0" NodeDescription="Vision Sensor 0" />
+    <NodeData Key="11" Location="-145 75" NodeType="OutputBit" MemMapAddress="4" NodeDescription="Pusher 0" />
+    <NodeData Key="9" Location="-475 225" NodeType="OutputBit" MemMapAddress="0" NodeDescription="Emitter 0 (Emit)" />
+    <NodeData Key="8" Location="-305 255" NodeType="InputBit" MemMapAddress="3" NodeDescription="Vision Sensor 1" />
+    <NodeData Key="10" Location="-150 250" NodeType="OutputBit" MemMapAddress="2" NodeDescription="Pusher 1" />
+    <NodeData Key="12" Location="-520 465" NodeType="InputBit" MemMapAddress="6" NodeDescription="Diffuse Sensor 0" />
+    <NodeData Key="13" Location="-80 455" NodeType="OutputBit" MemMapAddress="7" NodeDescription="Pusher 2" />
+    <NodeData Key="14" Location="80 455" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Ctu" />
+    <NodeData Key="15" Location="-385 470" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Sr" />
+    <NodeData Key="16" Location="-535 555" NodeType="InputBit" MemMapAddress="7" NodeDescription="Pusher 2 (Front Limit)" />
+    <NodeData Key="17" Location="-205 475" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOn" />
+    <NodeData Key="18" Location="-360 590" NodeType="NumericalSource" OutSource="1200" SourceValue="1200" MinValue="0" MaxValue="10000" />
+    <NodeData Key="19" Location="-135 615" NodeType="NumericalSource" OutSource="500" SourceValue="500" MinValue="0" MaxValue="10000" />
+    <NodeData Key="20" Location="230 465" NodeType="InternalMemoryInt" MemMapAddress="0" NodeDescription="number of M boxes" />
+    <NodeData Key="21" Location="-80 540" NodeType="BooleanSource" ButtonChecked="False" />
+    <NodeData Key="23" Location="140 30" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Ctu" />
+    <NodeData Key="24" Location="-30 160" NodeType="NumericalSource" OutSource="500" SourceValue="500" MinValue="0" MaxValue="10000" />
+    <NodeData Key="27" Location="160 245" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Ctu" />
+    <NodeData Key="28" Location="-35 345" NodeType="NumericalSource" OutSource="500" SourceValue="500" MinValue="0" MaxValue="10000" />
+    <NodeData Key="25" Location="300 50" NodeType="InternalMemoryInt" MemMapAddress="1" NodeDescription="number of plastic materials" />
+    <NodeData Key="29" Location="0 100" NodeType="BooleanSource" ButtonChecked="False" />
+    <NodeData Key="30" Location="-15 275" NodeType="BooleanSource" ButtonChecked="False" />
+    <NodeData Key="31" Location="315 255" NodeType="InternalMemoryInt" MemMapAddress="2" NodeDescription="number of metal materials" />
+    <NodeData Key="22" Location="-895 920" NodeType="InputBit" MemMapAddress="14" NodeDescription="Diffuse Sensor 1" />
+    <NodeData Key="26" Location="-245 1025" NodeType="OutputBit" MemMapAddress="9" NodeDescription="Two-Axis Pick &amp; Place 0 Z" />
+    <NodeData Key="32" Location="-435 855" NodeType="OutputBit" MemMapAddress="11" NodeDescription="Two-Axis Pick &amp; Place 0 (Grab)" />
+    <NodeData Key="36" Location="-680 875" NodeType="NumericalSource" OutSource="2000" SourceValue="2000" MinValue="0" MaxValue="10000" />
+    <NodeData Key="37" Location="-730 1010" NodeType="NumericalSource" OutSource="200" SourceValue="200" MinValue="0" MaxValue="10000" />
+    <NodeData Key="33" Location="390 1125" NodeType="OutputBit" MemMapAddress="10" NodeDescription="Two-Axis Pick &amp; Place 0 X" />
+    <NodeData Key="40" Location="-110 730" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOf" />
+    <NodeData Key="41" Location="-235 860" NodeType="NumericalSource" OutSource="20" SourceValue="20" MinValue="0" MaxValue="10000" />
+    <NodeData Key="38" Location="-465 720" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Rs" />
+    <NodeData Key="35" Location="-555 975" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOf" />
+    <NodeData Key="44" Location="-570 1080" NodeType="InputBit" MemMapAddress="11" NodeDescription="Two-Axis Pick &amp; Place 0 (Detected)" />
+    <NodeData Key="34" Location="-415 1000" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Rs" />
+    <NodeData Key="42" Location="-515 835" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOf" />
+    <NodeData Key="43" Location="100 1095" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.And2" />
+    <NodeData Key="45" Location="-75 1050" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Not" />
+    <NodeData Key="46" Location="270 1115" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOn" />
+    <NodeData Key="47" Location="105 1175" NodeType="NumericalSource" OutSource="20" SourceValue="20" MinValue="0" MaxValue="10000" />
+    <NodeData Key="48" Location="-580 1230" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Ctd" />
+    <NodeData Key="49" Location="-785 1350" NodeType="NumericalSource" OutSource="2" SourceValue="2" MinValue="0" MaxValue="10000" />
+    <NodeData Key="50" Location="-725 1205" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.RTrig" />
+    <NodeData Key="56" Location="-775 1270" NodeType="InputBit" MemMapAddress="21" NodeDescription="Diffuse Sensor 3" />
+    <NodeData Key="54" Location="-485 320" NodeType="OutputBit" MemMapAddress="29" NodeDescription="Belt Conveyor (2m) 2" />
+    <NodeData Key="64" Location="-850 1540" NodeType="InputBit" MemMapAddress="22" NodeDescription="Diffuse Sensor 4" />
+    <NodeData Key="65" Location="-700 1485" NodeType="OutputBit" MemMapAddress="28" NodeDescription="Emitter 1 (Emit)" />
+    <NodeData Key="66" Location="-475 -85" NodeType="OutputBit" MemMapAddress="16" NodeDescription="Belt Conveyor (2m) 1" />
+    <NodeData Key="51" Location="-25 1280" NodeType="OutputBit" MemMapAddress="17" NodeDescription="Belt Conveyor (4m) 2" />
+    <NodeData Key="57" Location="-590 1340" NodeType="NumericalSource" OutSource="3000" SourceValue="3000" MinValue="0" MaxValue="10000" />
+    <NodeData Key="58" Location="-355 1270" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOn" />
+    <NodeData Key="52" Location="-175 1285" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOf" />
+    <NodeData Key="53" Location="-353.2451509301178 1375.2059015284867" NodeType="NumericalSource" OutSource="450" SourceValue="450" MinValue="0" MaxValue="10000" />
+    <NodeData Key="59" Location="-680 1590" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Ctu" />
+    <NodeData Key="60" Location="-830 1650" NodeType="BooleanSource" ButtonChecked="False" />
+    <NodeData Key="61" Location="-860 1710" NodeType="NumericalSource" OutSource="500" SourceValue="500" MinValue="0" MaxValue="10000" />
+    <NodeData Key="62" Location="-525 1860" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Rs" />
+    <NodeData Key="67" Location="-185 1900" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOf" />
+    <NodeData Key="68" Location="-370 1940" NodeType="NumericalSource" OutSource="20" SourceValue="20" MinValue="0" MaxValue="10000" />
+    <NodeData Key="70" Location="-770 2170" NodeType="NumericalSource" OutSource="200" SourceValue="200" MinValue="0" MaxValue="10000" />
+    <NodeData Key="74" Location="-750 2720" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Ctu" />
+    <NodeData Key="77" Location="210 2255" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOn" />
+    <NodeData Key="80" Location="-770 2075" NodeType="NumericalSource" OutSource="2000" SourceValue="2000" MinValue="0" MaxValue="10000" />
+    <NodeData Key="82" Location="-600 2030" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOf" />
+    <NodeData Key="83" Location="-415 2515" NodeType="NumericalSource" OutSource="450" SourceValue="450" MinValue="0" MaxValue="10000" />
+    <NodeData Key="84" Location="-285 2370" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOf" />
+    <NodeData Key="85" Location="-835 2455" NodeType="NumericalSource" OutSource="2" SourceValue="2" MinValue="0" MaxValue="10000" />
+    <NodeData Key="87" Location="-650 2480" NodeType="NumericalSource" OutSource="3000" SourceValue="3000" MinValue="0" MaxValue="10000" />
+    <NodeData Key="88" Location="-445 2365" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOn" />
+    <NodeData Key="89" Location="-895 2180" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.RTrig" />
+    <NodeData Key="90" Location="-690 2340" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Ctd" />
+    <NodeData Key="92" Location="20 2330" NodeType="NumericalSource" OutSource="20" SourceValue="20" MinValue="0" MaxValue="10000" />
+    <NodeData Key="93" Location="40 2235" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.And2" />
+    <NodeData Key="94" Location="-135 2190" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Not" />
+    <NodeData Key="95" Location="-470 2135" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Rs" />
+    <NodeData Key="97" Location="-600 2135" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.TOf" />
+    <NodeData Key="98" Location="-790 1905" NodeType="InputBit" MemMapAddress="20" NodeDescription="Diffuse Sensor 2" />
+    <NodeData Key="99" Location="-736.79849011960289 1828.1528488756358" NodeType="BooleanSource" ButtonChecked="True" />
+    <NodeData Key="69" Location="-60 1900" NodeType="OutputBit" MemMapAddress="5" NodeDescription="Belt Conveyor (4m) 1" />
+    <NodeData Key="63" Location="-520 2035" NodeType="OutputBit" MemMapAddress="20" NodeDescription="Two-Axis Pick &amp; Place 1 (Grab)" />
+    <NodeData Key="81" Location="-310 2160" NodeType="OutputBit" MemMapAddress="18" NodeDescription="Two-Axis Pick &amp; Place 1 Z" />
+    <NodeData Key="96" Location="325 2265" NodeType="OutputBit" MemMapAddress="19" NodeDescription="Two-Axis Pick &amp; Place 1 X" />
+    <NodeData Key="78" Location="-615 2250" NodeType="InputBit" MemMapAddress="17" NodeDescription="Two-Axis Pick &amp; Place 1 (Detected)" />
+    <NodeData Key="79" Location="-980 2365" NodeType="InputBit" MemMapAddress="23" NodeDescription="Diffuse Sensor 5" />
+    <NodeData Key="91" Location="-125 2370" NodeType="OutputBit" MemMapAddress="25" NodeDescription="Belt Conveyor (4m) 3" />
+    <NodeData Key="86" Location="-925 2615" NodeType="InputBit" MemMapAddress="24" NodeDescription="Diffuse Sensor 6" />
+    <NodeData Key="75" Location="-730 2610" NodeType="OutputBit" MemMapAddress="26" NodeDescription="Emitter 2 (Emit)" />
+    <NodeData Key="71" Location="-888.95991148454971 2736.563526354339" NodeType="BooleanSource" ButtonChecked="False" />
+    <NodeData Key="72" Location="-918.95991148454971 2796.563526354339" NodeType="NumericalSource" OutSource="500" SourceValue="500" MinValue="0" MaxValue="10000" />
+    <NodeData Key="55" Location="-530 1590" NodeType="InternalMemoryInt" MemMapAddress="3" NodeDescription="Number of boxes containing plastic" />
+    <NodeData Key="73" Location="-605 2730" NodeType="InternalMemoryInt" MemMapAddress="4" NodeDescription="Number of boxes containing metal materials" />
+    <NodeData Key="76" Location="490 50" NodeType="OutputFloat" MemMapAddress="0" NodeDescription="Digital Display 0" />
+    <NodeData Key="100" Location="500 255" NodeType="OutputFloat" MemMapAddress="1" NodeDescription="Digital Display 1" />
+    <NodeData Key="101" Location="415 465" NodeType="OutputFloat" MemMapAddress="2" NodeDescription="Digital Display 2" />
+    <NodeData Key="102" Location="-315 1600" NodeType="OutputFloat" MemMapAddress="3" NodeDescription="Digital Display 3" />
+    <NodeData Key="103" Location="-385 2735" NodeType="OutputFloat" MemMapAddress="4" NodeDescription="Digital Display 4" />
+    <NodeData Key="104" Location="-770 -10" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.And2" />
+    <NodeData Key="105" Location="-965 65" NodeType="InputBit" MemMapAddress="25" NodeDescription="Start Button 0" />
+    <NodeData Key="106" Location="-715 145" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Rs" />
+    <NodeData Key="109" Location="-1095 220" NodeType="InputBit" MemMapAddress="26" NodeDescription="Emergency Stop 0" />
+    <NodeData Key="112" Location="-660 720" NodeType="BooleanSource" ButtonChecked="True" />
+    <NodeData Key="117" Location="-925 215" NodeType="InternalCustomNode" AssemblyName="Function Blocks" NodeID="ControlIO.Plugins.FunctionBlocks.Not" />
+    <LinkData From="7" To="11" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="8" To="10" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="12" To="15" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="16" To="15" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="15" To="17" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="18" To="17" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="17" To="13" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="13" To="14" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="19" To="14" FromPort="Out-Double-0" ToPort="In-Double-2" NodeType="LinkData" />
+    <LinkData From="14" To="20" FromPort="Out-Double-1" ToPort="In-Double-0" NodeType="LinkData" />
+    <LinkData From="21" To="14" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="24" To="23" FromPort="Out-Double-0" ToPort="In-Double-2" NodeType="LinkData" />
+    <LinkData From="28" To="27" FromPort="Out-Double-0" ToPort="In-Double-2" NodeType="LinkData" />
+    <LinkData From="23" To="25" FromPort="Out-Double-1" ToPort="In-Double-0" NodeType="LinkData" />
+    <LinkData From="29" To="23" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="30" To="27" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="27" To="31" FromPort="Out-Double-1" ToPort="In-Double-0" NodeType="LinkData" />
+    <LinkData From="10" To="27" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="11" To="23" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="41" To="40" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="38" To="40" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="22" To="35" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="37" To="35" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="35" To="34" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="44" To="34" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="36" To="42" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="22" To="42" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="42" To="32" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="34" To="26" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="44" To="43" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="26" To="45" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="45" To="43" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="43" To="46" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="47" To="46" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="46" To="33" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="49" To="48" FromPort="Out-Double-0" ToPort="In-Double-2" NodeType="LinkData" />
+    <LinkData From="64" To="65" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="56" To="48" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="57" To="58" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="50" To="48" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="48" To="58" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="22" To="50" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="58" To="52" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="53" To="52" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="52" To="51" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="61" To="59" FromPort="Out-Double-0" ToPort="In-Double-2" NodeType="LinkData" />
+    <LinkData From="60" To="59" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="64" To="59" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="68" To="67" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="62" To="67" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="93" To="77" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="92" To="77" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="80" To="82" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="88" To="84" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="83" To="84" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="87" To="88" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="90" To="88" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="85" To="90" FromPort="Out-Double-0" ToPort="In-Double-2" NodeType="LinkData" />
+    <LinkData From="89" To="90" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="94" To="93" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="97" To="95" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="70" To="97" FromPort="Out-Double-0" ToPort="In-Double-1" NodeType="LinkData" />
+    <LinkData From="98" To="82" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="98" To="62" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="99" To="62" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="98" To="97" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="98" To="89" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="67" To="69" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="82" To="63" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="81" To="94" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="95" To="81" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="77" To="96" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="78" To="95" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="78" To="93" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="79" To="90" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="84" To="91" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="86" To="74" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="86" To="75" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="71" To="74" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="72" To="74" FromPort="Out-Double-0" ToPort="In-Double-2" NodeType="LinkData" />
+    <LinkData From="59" To="55" FromPort="Out-Double-1" ToPort="In-Double-0" NodeType="LinkData" />
+    <LinkData From="74" To="73" FromPort="Out-Double-1" ToPort="In-Double-0" NodeType="LinkData" />
+    <LinkData From="25" To="76" FromPort="Out-Double-0" ToPort="In-Double-0" NodeType="LinkData" />
+    <LinkData From="31" To="100" FromPort="Out-Double-0" ToPort="In-Double-0" NodeType="LinkData" />
+    <LinkData From="20" To="101" FromPort="Out-Double-0" ToPort="In-Double-0" NodeType="LinkData" />
+    <LinkData From="55" To="102" FromPort="Out-Double-0" ToPort="In-Double-0" NodeType="LinkData" />
+    <LinkData From="73" To="103" FromPort="Out-Double-0" ToPort="In-Double-0" NodeType="LinkData" />
+    <LinkData From="105" To="104" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="109" To="117" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="40" To="4" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="2" To="104" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="104" To="106" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="106" To="3" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="106" To="66" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="106" To="6" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="106" To="9" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="106" To="54" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+    <LinkData From="117" To="106" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="22" To="38" FromPort="Out-Bit-0" ToPort="In-Bit-1" NodeType="LinkData" />
+    <LinkData From="112" To="38" FromPort="Out-Bit-0" ToPort="In-Bit-0" NodeType="LinkData" />
+  </Diagram>
+</ControlIO>
